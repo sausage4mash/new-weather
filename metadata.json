@@ -1,0 +1,5 @@
+{
+  "name": "Isle of Wight Weather",
+  "description": "5-day weather forecast for the Isle of Wight. Built with Vanilla JS and Open-Meteo API.",
+  "requestFramePermissions": []
+}
